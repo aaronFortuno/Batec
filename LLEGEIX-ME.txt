@@ -1,0 +1,43 @@
+Batec 0.1.0   ·   Windows 11 x64
+
+Extreu la carpeta sencera i obre Batec.exe. Deixa libmpv-2.dll al costat
+de l’executable. Si ja hi és, pots començar a escoltar sense instal·lar res.
+No cal canviar el reproductor predeterminat de Windows.
+
+Obrir i escoltar
+  Ctrl + O              Tria un fitxer o diversos
+  Ctrl + Maj + O        Afegeix a la cua
+  Arrossega fitxers     Substitueix la cua
+  Ctrl + arrossega      Afegeix a la cua
+  Q                     Mostra la cua
+  Espai                 Reprodueix o pausa
+  H / N                 Anterior o següent
+  ← / →                 Salta 5 segons. Amb Maj, 1 segon
+  ↑ / ↓                 Ajusta el volum
+  M                     Activa o desactiva el silenci
+
+Repetir un passatge
+  Maj + arrossega       Marca un fragment sobre la barra o l’ona
+  B                     Marca l’inici. Torna a prémer B per marcar el final
+  B un tercer cop       Esborra el bucle
+  + / −                 Canvia la velocitat conservant l’afinació
+  0                     Recupera la velocitat original
+
+Finestra
+  C                     Alterna el mode compacte d’àudio
+  P                     Manté la finestra al davant
+  F o doble clic        Entra o surt de la pantalla completa de vídeo
+  Esc                   Surt de pantalla completa o cancel·la el bucle
+  F1                    Consulta les dreceres
+
+La roda actua sobre el control on tens el punter. Per veure els controls
+en pantalla completa, acosta el punter a la vora superior o inferior.
+
+L’ona es calcula en segon pla per a fitxers d’àudio compatibles amb
+Media Foundation de fins a 15 minuts. La resta conserva la barra temporal.
+
+En aquesta versió la cua i els ajustos es perden en tancar l’aplicació.
+El codi de Batec té llicència MIT. La biblioteca de reproducció és
+independent. Consulta LICENSE i THIRD_PARTY.md.
+
+https://github.com/aaronFortuno/Batec
